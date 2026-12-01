@@ -449,6 +449,7 @@ export * from './components/pro-colorful';
 export * from './components/prq-colorful';
 export * from './components/ptoy-colorful';
 export * from './components/qash-circle-colorful';
+export * from './components/qie-wallet-colorful';
 export * from './components/qkc-circle-colorful';
 export * from './components/qnt-colorful';
 export * from './components/qrl-colorful';
