@@ -8,3 +8,4 @@ export * from './okx-wallet';
 export * from './im-token';
 export * from './mobile-wallet';
 export * from './rainbow-wallet';
+export * from './qie-wallet';
